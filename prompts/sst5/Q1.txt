@@ -1,0 +1,1 @@
+Determine the overall attitude expressed about the film and select the sentiment level that fits its intensity.

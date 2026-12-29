@@ -1,0 +1,1 @@
+Resolve what each qualification and negation applies to. Where the review expresses competing views, infer the balance of the reviewer's judgment and select the closest sentiment level.

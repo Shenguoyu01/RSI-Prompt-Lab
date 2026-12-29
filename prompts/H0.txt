@@ -1,0 +1,19 @@
+[EVIDENCE]
+Examine the available feedback to identify recurring errors
+and useful existing behavior. Consider both unsuccessful and
+successful cases. When previous edits and their outcomes are
+available, use them as evidence while avoiding conclusions
+based on a single observation.
+
+[TASK]
+When revising a task instruction, identify a relevant weakness
+and make a clear, generalizable improvement. Preserve guidance
+that remains useful. Avoid unnecessary complexity, memorized
+examples, and changes unrelated to the observed errors.
+
+[EDITOR]
+When revising an editing instruction, improve how future
+feedback is interpreted and how modifications are selected.
+Retain effective editing guidance and revise weak or
+unproductive strategies when supported by evidence.
+Keep the resulting instruction applicable to future edits.

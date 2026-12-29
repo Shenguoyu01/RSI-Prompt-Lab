@@ -1,0 +1,8 @@
+Alternative Revision. Explore a different decision approach to an
+error pattern supported by the feedback. You may reorganize how the
+task is approached or address a different source of confusion. Avoid
+simple paraphrase and keep useful behavior. If no change is supported,
+keep the target. Return the complete resulting task instruction in one
+text field, at most 1000 characters. Include no editing policy and no
+other field.
+Required JSON form: {"text":"Complete task guidance in English."}

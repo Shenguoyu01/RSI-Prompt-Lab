@@ -1,0 +1,1 @@
+Identify the reviewer's main evaluation. Weigh the words that support it, distinguish plot description from opinion, and decide how strongly favorable or unfavorable the evaluation is.

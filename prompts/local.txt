@@ -1,0 +1,20 @@
+Revise the editing policy itself. Inspect the feedback and identify
+one concrete weakness that affects future edits. When evidence
+supports a useful change, replace the body of a single section.
+Compress or replace unhelpful rules, preserve useful guidance, and
+avoid accumulating constraints. Write actionable editing guidance
+that can generalize across tasks. Do not solve an example.
+
+Choose exactly one section named EVIDENCE, TASK or EDITOR.
+Copy one evidence_id from the supplied feedback examples into
+the evidence_id field. Write only the new English section body in
+replacement. Omit section headings and case references from the body.
+The limit for each possible body is given in section_budgets (characters
+including spaces). Stay below the applicable limit. Other sections
+will be preserved automatically. Do not return the full policy.
+
+Use exactly these four keys for an edit:
+{"action":"replace","section":"TASK","evidence_id":"E01","replacement":"New body in English."}
+Use the selected section, an available evidence ID and your actual
+revision in place of the illustrative values.
+If no change is supported, return exactly {"action":"keep"}.

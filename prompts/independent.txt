@@ -1,0 +1,6 @@
+Revise the task instruction in one step. Use the active policy and
+the supplied evidence to improve guidance for future inputs.
+If no change is supported, keep the target. Return the complete
+resulting instruction in one text field, at most 1000 characters.
+Include no editing policy and no other field.
+Required JSON form: {"text":"Complete task guidance in English."}

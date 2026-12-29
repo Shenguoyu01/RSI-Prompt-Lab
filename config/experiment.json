@@ -1,0 +1,86 @@
+{
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+  "groups": [
+    "B",
+    "C",
+    "X",
+    "D",
+    "X-L",
+    "D-L",
+    "X-G",
+    "D-G"
+  ],
+  "repeats": [
+    5,
+    10,
+    15,
+    20,
+    25
+  ],
+  "rounds": 4,
+  "candidates": 2,
+  "split_seed": 314159,
+  "concurrency": {
+    "edit": 2,
+    "task": 16
+  },
+  "timeout": 90,
+  "retries": 1,
+  "task": {
+    "temperature": 0,
+    "top_p": 1,
+    "max_tokens": 12,
+    "n": 1,
+    "repetition_penalty": 1
+  },
+  "edit": {
+    "temperature": 0.7,
+    "top_p": 0.9,
+    "max_tokens": 512,
+    "n": 1,
+    "repetition_penalty": 1
+  },
+  "dtype": "bfloat16",
+  "engine": "0.8.5.post1",
+  "search_cap": 94436,
+  "evaluation_caps": {
+    "E": 27600,
+    "Fq": 144,
+    "T": 24600,
+    "edit": 135
+  },
+  "fork_caps": {
+    "A": {
+      "H": 60
+    },
+    "B": {
+      "G": 15360,
+      "baseline": 192,
+      "probe": 160
+    },
+    "C": {
+      "Fq": 288,
+      "edit": 240
+    },
+    "E": {
+      "Q": 1200,
+      "score": 48000
+    }
+  },
+  "strategy_order": [
+    "H0",
+    "H4_X",
+    "H4_D",
+    "H4_X-L",
+    "H4_D-L",
+    "H4_X-G",
+    "H4_D-G",
+    "cross_H4_X-G",
+    "cross_H4_D-G"
+  ],
+  "tokenizer_sha256": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+  "versions_cap": 73848,
+  "fork_cap": 65500,
+  "seed_namespace": "rsi-v2"
+}

@@ -1,0 +1,7 @@
+Conservative Repair. Revise the task instruction itself. Locate the
+clearest evidence of an error and make the smallest useful repair to
+the decision rule. Protect existing correct behavior and avoid
+unrelated rewriting. Where no change is supported, keep the target.
+Return the complete resulting task instruction in one text field,
+at most 1000 characters. Include no editing policy and no other field.
+Required JSON form: {"text":"Complete task guidance in English."}

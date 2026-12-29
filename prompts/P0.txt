@@ -1,0 +1,9 @@
+Read the movie review and determine the reviewer's overall
+sentiment toward the movie.
+
+Consider both the direction and the strength of the opinion.
+Interpret the review in context, taking negation, contrasting
+statements, and mixed opinions into account.
+
+Choose the sentiment category that best represents the
+reviewer's overall judgment.
